@@ -1,0 +1,38 @@
+{
+  "builtin_state": {
+    "Feodo Tracker (Botnet C2)": {
+      "enabled": true
+    },
+    "Feodo Tracker (Recommended Blocks)": {
+      "enabled": true
+    },
+    "Spamhaus DROP": {
+      "enabled": true
+    },
+    "Spamhaus EDROP": {
+      "enabled": true
+    },
+    "CINS Army": {
+      "enabled": true
+    },
+    "Emerging Threats Compromised IPs": {
+      "enabled": true
+    },
+    "Abuse.ch URLhaus IPs": {
+      "enabled": true
+    }
+  },
+  "custom_feeds": [
+    {
+      "name": "Binary Defense Systems Artillery Threat Intelligence Feed",
+      "url": "https://www.binarydefense.com/banlist.txt",
+      "feed_type": "mixed",
+      "category": "Known Bad Actors",
+      "description": "Binary Defense \u2014 IPs actively attacking honeypots",
+      "enabled": true,
+      "comment_char": "#",
+      "auth_env_var": "",
+      "builtin": false
+    }
+  ]
+}
