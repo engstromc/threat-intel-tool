@@ -1,0 +1,14 @@
+# Credentials and local config
+.env
+.env.corey
+ 
+# Persistent feed state — contains custom feed configs, keep local
+feeds_custom.json
+ 
+# Python
+__pycache__/
+*.pyc
+.venv/
+ 
+# macOS
+.DS_Store
